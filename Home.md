@@ -1,14 +1,14 @@
 ### Gateway Api (**mos-gateway-api**)
  
 &nbsp;  
-  
-![Gateway Api](https://github.com/user-attachments/assets/d2296470-dcf0-4a70-a877-fb4546a2084a)
+   
+![Gateway Api](https://github.com/user-attachments/assets/0e21570d-740a-4432-ab12-2e925242c6e1)
 
 &nbsp; 
 
-The Gateway Api provides a way to access the six Api endpoints through a singular URL. 
+The Gateway Api provides a way to access the endpoints of the six Apis through a singular URL. 
   
-The Ocelot Gateway Api is used to route HTTP requests and authenticate the requests.
+The Ocelot Gateway Api project is used to route HTTP requests and authenticate the requests.
 
 When a request is made to the Gateway Api, the request is authenticated with the jwt token, if successful the request is redirected to
 the appropriate Api.
